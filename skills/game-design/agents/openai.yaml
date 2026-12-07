@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏策划与美术方向"
+  short_description: "完成玩法选型、世界与叙事设计及美术方向"
+  default_prompt: "用 $game-design 为本次小说改编选定可玩方向，并写出 CONCEPT、GAME_DESIGN 与 ART_DIRECTION。"

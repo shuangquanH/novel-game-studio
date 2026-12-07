@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说游戏化拆解"
+  short_description: "通读拆书，整理主线、高光冲突、人物关系与世界规矩"
+  default_prompt: "用 $novel-game-analyze 整理这本小说的主线、高光冲突、人物关系、世界规矩与改编边界，形成带出处的 SOURCE_BIBLE。"

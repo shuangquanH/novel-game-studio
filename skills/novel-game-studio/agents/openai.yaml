@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说改编游戏总入口"
+  short_description: "把小说做成可玩的游戏"
+  default_prompt: "用 $novel-game-studio 把这本小说改编为适合目标平台的可玩游戏。"

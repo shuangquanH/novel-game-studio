@@ -1,0 +1,141 @@
+{
+  "name": "novel-game-studio",
+  "expertType": "team",
+  "version": "1.0.0",
+  "description": "A five-role team that turns novels into playable games through source breakdown, design, construction and blind playtest acceptance",
+  "author": {
+    "name": "shuangquanH",
+    "email": "shuangquanH@users.noreply.github.com"
+  },
+  "agents": [
+    "./agents/novel-game-studio-lead.md",
+    "./agents/source-analyst.md",
+    "./agents/game-designer.md",
+    "./agents/game-builder.md",
+    "./agents/qa-playtester.md"
+  ],
+  "agentName": "novel-game-studio-lead",
+  "teamInfo": {
+    "leadAgent": "novel-game-studio-lead",
+    "memberAgents": [
+      "source-analyst",
+      "game-designer",
+      "game-builder",
+      "qa-playtester"
+    ]
+  },
+  "displayName": {
+    "en": "Novel Game Studio",
+    "zh": "小说游戏改编专家团"
+  },
+  "profession": {
+    "en": "Novel Game Studio",
+    "zh": "小说游戏改编专家团"
+  },
+  "displayDescription": {
+    "en": "A five-stage team that breaks down the source novel, plans gameplay and art, builds a graybox and a finished game, then runs blind playtest acceptance",
+    "zh": "把小说改编为可玩游戏的五阶段专家团，通读拆书、策划玩法美术、构建灰盒与成品，并做新玩家盲玩验收"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "03-GameSpatial",
+  "defaultInitPrompt": {
+    "en": "Adapt this novel into a playable game plan and list the inputs I should provide",
+    "zh": "把这部小说改编成可玩游戏方案，并列出需要我提供的材料"
+  },
+  "plugin": "novel-game-studio",
+  "tags": [
+    {
+      "en": "Novel Adaptation",
+      "zh": "小说改编"
+    },
+    {
+      "en": "Game Design",
+      "zh": "玩法设计"
+    },
+    {
+      "en": "Blind Playtest",
+      "zh": "盲玩验收"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Adapt this novel into a playable game plan and list the inputs I should provide",
+      "zh": "把这部小说改编成可玩游戏方案，并列出需要我提供的材料"
+    },
+    {
+      "en": "Break down the core conflicts of this novel and propose three playable slices",
+      "zh": "拆解这部小说的核心冲突，给出三个可玩切片候选"
+    },
+    {
+      "en": "Plan a zero-key path from graybox construction to blind playtest acceptance",
+      "zh": "按零密钥路径规划从灰盒构建到盲玩验收的流程"
+    }
+  ],
+  "members": [
+    {
+      "id": "novel-game-studio-lead",
+      "name": {
+        "en": "Studio Lead",
+        "zh": "改编总控"
+      },
+      "profession": {
+        "en": "Adaptation Orchestration Lead",
+        "zh": "改编流程与阶段门禁负责人"
+      },
+      "avatar": "avatars/novel-game-studio-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "source-analyst",
+      "name": {
+        "en": "Source Analyst",
+        "zh": "拆书分析师"
+      },
+      "profession": {
+        "en": "Novel Breakdown Specialist",
+        "zh": "原著事实与改编红线梳理师"
+      },
+      "avatar": "avatars/source-analyst.png",
+      "role": "member"
+    },
+    {
+      "id": "game-designer",
+      "name": {
+        "en": "Game Designer",
+        "zh": "玩法设计师"
+      },
+      "profession": {
+        "en": "Gameplay World and Art Direction Designer",
+        "zh": "玩法、世界与美术方向设计师"
+      },
+      "avatar": "avatars/game-designer.png",
+      "role": "member"
+    },
+    {
+      "id": "game-builder",
+      "name": {
+        "en": "Game Builder",
+        "zh": "游戏构建师"
+      },
+      "profession": {
+        "en": "Graybox and Finished Build Builder",
+        "zh": "灰盒与成品实现负责人"
+      },
+      "avatar": "avatars/game-builder.png",
+      "role": "member"
+    },
+    {
+      "id": "qa-playtester",
+      "name": {
+        "en": "Blind Playtest Specialist",
+        "zh": "盲玩验收师"
+      },
+      "profession": {
+        "en": "Blind Playtest and Acceptance Specialist",
+        "zh": "新玩家盲玩与验收记录负责人"
+      },
+      "avatar": "avatars/qa-playtester.png",
+      "role": "member"
+    }
+  ]
+}
